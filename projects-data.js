@@ -41,7 +41,20 @@ const PROJECTS_DATA = [
     liveLabel: "Visit Live Site",
     date: "2026",
   },
-
+ {
+    id: "kesar and crumb",
+    title: "Modern SaaS / Agency Landing Page",
+    category: "web",
+    categoryLabel: "Frontend UI",
+    description:
+      "Lightweight, zero-dependency static landing page built for high conversion, crisp responsive layout, and instant loading.",
+    tags: ["HTML5", "CSS3", "JavaScript"],
+    image: "./images/projects/s2.png", // Add screenshot e.g. "./images/projects/s1.png"
+    thumbStyle: "thumb-cyan",
+    liveUrl: "https://satbali.github.io/kesarcrumb/",
+    liveLabel: "Visit Live Site",
+    date: "2026",
+  },
   {
     id: "quiz-platform",
     title: "Interactive Quiz & Assessment Platform",
