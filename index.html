@@ -239,8 +239,7 @@
                 <div class="section-header reveal">
                     <span class="section-kicker">Selected Work</span>
                     <h2 class="section-title">Featured Projects</h2>
-                    <p class="section-desc">Filter by category to explore web development, WordPress, and graphic design
-                        work.</p>
+                    <p class="section-desc">Filter by category or click any card to open that specific project, its screenshots, and live site link.</p>
                 </div>
 
                 <div class="filter-bar reveal" role="tablist" aria-label="Project Categories">
@@ -251,11 +250,16 @@
                     <button class="filter-btn" data-filter="design" role="tab" aria-selected="false">Design</button>
                 </div>
 
+                <!-- Each card links to its OWN unique project URL: ./projects.html?project=UNIQUE_ID -->
+                <!-- To add more featured cards, duplicate an <article> and match data-href to an "id" in projects-data.js -->
                 <div class="cards-grid projects-grid" id="projectsGrid">
                     <!-- Project 1 -->
-                    <article class="card project-card reveal" data-category="web">
+                    <article class="card project-card project-card-link reveal" data-category="web"
+                        data-href="./projects.html?project=quiz-platform" role="link" tabindex="0"
+                        aria-label="Interactive Quiz and Assessment Platform — View project details">
                         <div class="project-thumb thumb-indigo">
                             <span>MERN Web App</span>
+                            <div class="project-thumb-overlay">View Project &rarr;</div>
                         </div>
                         <div class="project-body">
                             <h3>Interactive Quiz &amp; Assessment Platform</h3>
@@ -265,18 +269,20 @@
                                 <span>React.js</span><span>Express</span><span>MongoDB</span>
                             </div>
                             <div class="project-links">
-                                <a href="https://YOUR_LIVE_DEMO_LINK_1" target="_blank" rel="noopener noreferrer">Live
-                                    Demo &rarr;</a>
-                                <a href="https://github.com/YOUR_USERNAME/REPO_1" target="_blank"
-                                    rel="noopener noreferrer">GitHub</a>
+                                <span class="project-cta-label">View Project &rarr;</span>
+                                <a href="https://YOUR_LIVE_DEMO_LINK_1" target="_blank" rel="noopener noreferrer"
+                                    class="project-ext-link">Live Demo &nearr;</a>
                             </div>
                         </div>
                     </article>
 
                     <!-- Project 2 -->
-                    <article class="card project-card reveal" data-category="wordpress">
+                    <article class="card project-card project-card-link reveal" data-category="wordpress"
+                        data-href="./projects.html?project=coaching-website" role="link" tabindex="0"
+                        aria-label="Business and Coaching Landing Website — View project details">
                         <div class="project-thumb thumb-emerald">
                             <span>WordPress Site</span>
+                            <div class="project-thumb-overlay">View Project &rarr;</div>
                         </div>
                         <div class="project-body">
                             <h3>Business &amp; Coaching Landing Website</h3>
@@ -286,39 +292,43 @@
                                 <span>WordPress</span><span>CSS3</span><span>SEO</span>
                             </div>
                             <div class="project-links">
-                                <a href="https://YOUR_LIVE_DEMO_LINK_2" target="_blank" rel="noopener noreferrer">Live
-                                    Demo &rarr;</a>
-                                <a href="https://github.com/YOUR_USERNAME/REPO_2" target="_blank"
-                                    rel="noopener noreferrer">Case Study</a>
+                                <span class="project-cta-label">View Project &rarr;</span>
+                                <a href="https://YOUR_LIVE_DEMO_LINK_2" target="_blank" rel="noopener noreferrer"
+                                    class="project-ext-link">Live Demo &nearr;</a>
                             </div>
                         </div>
                     </article>
 
                     <!-- Project 3 -->
-                    <article class="card project-card reveal" data-category="web">
+                    <article class="card project-card project-card-link reveal" data-category="web"
+                        data-href="./projects.html?project=stride" role="link" tabindex="0"
+                        aria-label="Modern SaaS / Agency Landing Page — View project details">
                         <div class="project-thumb thumb-cyan">
                             <span>Frontend UI</span>
+                            <div class="project-thumb-overlay">View Project &rarr;</div>
                         </div>
                         <div class="project-body">
                             <h3>Modern SaaS / Agency Landing Page</h3>
                             <p>Lightweight, zero-dependency static landing page built for high conversion and instant
-                                GitHub Pages / Vercel hosting.</p>
+                                hosting.</p>
                             <div class="tag-row">
                                 <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
                             </div>
                             <div class="project-links">
-                                <a href="https://satbali.github.io/stride/" target="_blank" rel="noopener noreferrer">Live
-                                    Demo &rarr;</a>
-                                <a href="https://github.com/YOUR_USERNAME/REPO_3" target="_blank"
-                                    rel="noopener noreferrer">GitHub</a>
+                                <span class="project-cta-label">View Project &rarr;</span>
+                                <a href="https://satbali.github.io/stride/" target="_blank" rel="noopener noreferrer"
+                                    class="project-ext-link">Live Demo &nearr;</a>
                             </div>
                         </div>
                     </article>
 
                     <!-- Project 4 -->
-                    <article class="card project-card reveal" data-category="design">
+                    <article class="card project-card project-card-link reveal" data-category="design"
+                        data-href="./projects.html?project=brand-kit" role="link" tabindex="0"
+                        aria-label="Brand Identity and Promotional Kit — View project details">
                         <div class="project-thumb thumb-amber">
                             <span>Graphic Design</span>
+                            <div class="project-thumb-overlay">View Project &rarr;</div>
                         </div>
                         <div class="project-body">
                             <h3>Brand Identity &amp; Promotional Kit</h3>
@@ -328,11 +338,16 @@
                                 <span>Illustrator</span><span>Photoshop</span><span>Branding</span>
                             </div>
                             <div class="project-links">
+                                <span class="project-cta-label">View Project &rarr;</span>
                                 <a href="https://www.behance.net/YOUR_USERNAME" target="_blank"
-                                    rel="noopener noreferrer">View Showcase &rarr;</a>
+                                    rel="noopener noreferrer" class="project-ext-link">View Showcase &nearr;</a>
                             </div>
                         </div>
                     </article>
+                </div>
+
+                <div class="projects-cta-row reveal">
+                    <a href="./projects.html" class="btn btn-secondary">View All Projects &rarr;</a>
                 </div>
             </div>
         </section>
