@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All Projects — Rahul Kumar</title>
+    <meta name="description"
+        content="Browse all web development, WordPress, and graphic design projects created by Rahul Kumar." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="./index.html#home" class="logo">RK<span>.</span></a>
+
+            <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+                <a href="./index.html#services" class="nav-link">Services</a>
+                <a href="./index.html#skills" class="nav-link">Skills</a>
+                <a href="./projects.html" class="nav-link active" aria-current="page">Projects</a>
+                <a href="./index.html#experience" class="nav-link">Experience</a>
+                <a href="./index.html#contact" class="nav-link">Contact</a>
+                <a href="./index.html#contact" class="btn btn-primary btn-sm mobile-cta">Hire Me</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="icon-btn" id="themeToggle" aria-label="Toggle Light/Dark Mode" title="Toggle theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+
+                <a href="./index.html#contact" class="btn btn-primary btn-sm desktop-cta">Hire Me</a>
+
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Showcase Hero -->
+        <section class="showcase-hero">
+            <div class="hero-glow" aria-hidden="true"></div>
+            <div class="container showcase-hero-content">
+                <a href="./index.html#projects" class="back-link">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <line x1="19" y1="12" x2="5" y2="12"></line>
+                        <polyline points="12 19 5 12 12 5"></polyline>
+                    </svg>
+                    Back to Portfolio
+                </a>
+
+                <span class="section-kicker">Project Showcase</span>
+                <h1 class="showcase-title">All <span class="gradient-text">Projects</span> I've Built</h1>
+                <p class="showcase-subtitle">
+                    Explore live websites, full-stack web apps, WordPress builds, and graphic design work. Click any
+                    screenshot to view it up close, or open the live site directly.
+                </p>
+            </div>
+        </section>
+
+        <!-- All Projects Grid -->
+        <section class="section showcase-section">
+            <div class="container">
+                <!-- Specific Project Spotlight (shown when URL has ?project=ID) -->
+                <div class="spotlight-wrapper" id="spotlightSection" hidden></div>
+
+                <div class="showcase-not-found" id="spotlightNotFound" hidden>
+                    <span>No project matched that link — showing all projects below.</span>
+                    <button type="button" class="text-btn" id="dismissNotFound">Dismiss</button>
+                </div>
+
+                <div class="more-projects-header" id="moreProjectsHeader" hidden>
+                    <h2>More Projects</h2>
+                    <a href="./projects.html" class="back-link-inline">View All Projects &rarr;</a>
+                </div>
+
+                <div class="showcase-toolbar">
+                    <div class="filter-bar showcase-filters" role="tablist" aria-label="Project Categories">
+                        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+                        <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web / MERN</button>
+                        <button class="filter-btn" data-filter="wordpress" role="tab"
+                            aria-selected="false">WordPress</button>
+                        <button class="filter-btn" data-filter="design" role="tab" aria-selected="false">Design</button>
+                    </div>
+                    <div class="toolbar-right">
+                        <input type="search" id="projectSearch" class="project-search"
+                            placeholder="Search projects or tags..." aria-label="Search projects" />
+                        <p class="project-count" id="projectCount" aria-live="polite"></p>
+                    </div>
+                </div>
+
+                <div class="cards-grid showcase-grid" id="allProjectsGrid"></div>
+
+                <div class="showcase-empty" id="showcaseEmpty" hidden>
+                    <h3>No matching projects found</h3>
+                    <p>Try a different search term or explore another category.</p>
+                </div>
+
+                <div class="showcase-bottom-cta">
+                    <div>
+                        <h3>Have a project in mind?</h3>
+                        <p>Let's build something fast, modern, and tailored to your goals.</p>
+                    </div>
+                    <a href="./index.html#contact" class="btn btn-primary">Start a Project</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Screenshot Lightbox Modal -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+        <div class="lightbox-backdrop" data-close-lightbox></div>
+        <div class="lightbox-dialog">
+            <div class="lightbox-header">
+                <h3 id="lightboxTitle">Project Preview</h3>
+                <button type="button" class="icon-btn lightbox-close" id="lightboxClose"
+                    aria-label="Close preview">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <div class="lightbox-body">
+                <img id="lightboxImage" src="" alt="" />
+            </div>
+            <div class="lightbox-footer">
+                <p id="lightboxDesc"></p>
+                <a id="lightboxLink" href="#" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-primary btn-sm">
+                    Visit Live Site
+                    <svg class="ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="year"></span> Rahul Kumar. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="./index.html#home">Home</a>
+                <a href="./index.html#services">Services</a>
+                <a href="./projects.html">Projects</a>
+                <a href="./index.html#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./projects-data.js"></script>
+    <script src="./script.js"></script>
+</body>
+
+</html>
