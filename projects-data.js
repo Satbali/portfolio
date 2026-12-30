@@ -72,7 +72,7 @@ const PROJECTS_DATA = [
   {
     id: "patna chronicle",
     title: "A webapp",
-    category: "MERn",
+    category: "MERN",
     categoryLabel: "MERN Web App",
     description:
       "A ture webapp which is made using react ",
@@ -80,6 +80,20 @@ const PROJECTS_DATA = [
     image: "./images/projects/s4.png", // Add screenshot e.g. "./images/projects/s1.png"
     thumbStyle: "thumb-cyan",
     liveUrl: "https://patnachronicle.vercel.app/",
+    liveLabel: "Visit Live Site",
+    date: "2026",
+  },
+  {
+    id: "red velvet bakery",
+    title: "A webapp",
+    category: "MERN",
+    categoryLabel: "MERN Web App",
+    description:
+      "A ture webapp which is made using react ",
+    tags: ["React", "Vite", "node"],
+    image: "./images/projects/s5.png", // Add screenshot e.g. "./images/projects/s1.png"
+    thumbStyle: "thumb-cyan",
+    liveUrl: "https://redvelvetbakery.vercel.app/",
     liveLabel: "Visit Live Site",
     date: "2026",
   },
