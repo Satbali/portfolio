@@ -75,7 +75,7 @@ const PROJECTS_DATA = [
     category: "MERN",
     categoryLabel: "MERN Web App",
     description:
-      "A ture webapp which is made using react ",
+      "Full-stack timed testing platform with JSON question-bank uploads, performance analytics, and downloadable PDF reports. ",
     tags: ["React", "Vite", "node"],
     image: "./images/projects/s4.png", // Add screenshot e.g. "./images/projects/s1.png"
     thumbStyle: "thumb-cyan",
@@ -89,7 +89,7 @@ const PROJECTS_DATA = [
     category: "MERN",
     categoryLabel: "MERN Web App",
     description:
-      "A ture webapp which is made using react ",
+      "Full-stack timed testing platform with JSON question-bank uploads, performance analytics, and downloadable PDF reports. ",
     tags: ["React", "Vite", "node"],
     image: "./images/projects/s5.png", // Add screenshot e.g. "./images/projects/s1.png"
     thumbStyle: "thumb-cyan",
