@@ -70,6 +70,20 @@ const PROJECTS_DATA = [
     date: "2026",
   },
   {
+    id: "patna chronicle",
+    title: "A webapp",
+    category: "MERn",
+    categoryLabel: "MERN Web App",
+    description:
+      "A ture webapp which is made using react ",
+    tags: ["React", "Vite", "node"],
+    image: "./images/projects/s4.png", // Add screenshot e.g. "./images/projects/s1.png"
+    thumbStyle: "thumb-cyan",
+    liveUrl: "https://patnachronicle.vercel.app/",
+    liveLabel: "Visit Live Site",
+    date: "2026",
+  },
+  {
     id: "quiz-platform",
     title: "Interactive Quiz & Assessment Platform",
     category: "web",
